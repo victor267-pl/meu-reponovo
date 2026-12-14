@@ -1,0 +1,439 @@
+{
+    "Motherboard": {
+        "Name": "SAMSUNG NP750XGJ-KG4BR",
+        "Chipset": "Raptor Lake-P",
+        "Platform": "Laptop"
+    },
+    "BIOS": {
+        "Version": "P11CFP.025.251116.HQ",
+        "Release Date": "2025-11-16",
+        "System Type": "x64-based",
+        "Firmware Type": "UEFI",
+        "Secure Boot": "Enabled"
+    },
+    "CPU": {
+        "Manufacturer": "Intel",
+        "Processor Name": "13th Gen Intel(R) Core(TM) i5-1335U",
+        "Codename": "Raptor Lake-U",
+        "Core Count": "10",
+        "CPU Count": "01",
+        "SIMD Features": "SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, AVX, AVX2"
+    },
+    "GPU": {
+        "Intel(R) Iris(R) Xe Graphics": {
+            "Manufacturer": "Intel",
+            "Codename": "Raptor Lake-P",
+            "Device ID": "8086-A7A1",
+            "Device Type": "Integrated GPU",
+            "Subsystem ID": "C1D9144D",
+            "PCI Path": "PciRoot(0x0)/Pci(0x2,0x0)",
+            "ACPI Path": "\\_SB.PC00.GFX0",
+            "Resizable BAR": "Disabled"
+        }
+    },
+    "Monitor": {
+        "STAAFC9": {
+            "Connector Type": "Internal",
+            "Resolution": "1920x1080",
+            "Connected GPU": "Intel(R) Iris(R) Xe Graphics"
+        }
+    },
+    "Network": {
+        "Intel(R) Wi-Fi 6 AX201 160MHz": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51F1",
+            "Subsystem ID": "60748086",
+            "PCI Path": "PciRoot(0x0)/Pci(0x14,0x3)",
+            "ACPI Path": "\\_SB.PC00.CNVW"
+        },
+        "Realtek PCIe GbE Family Controller": {
+            "Bus Type": "PCI",
+            "Device ID": "10EC-8168",
+            "Subsystem ID": "C1D9144D",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1c,0x0)/Pci(0x0,0x0)",
+            "ACPI Path": "\\_SB.PC00.RP07.PXSX"
+        }
+    },
+    "Sound": {
+        "Realtek(R) Audio": {
+            "Bus Type": "INTELAUDIO",
+            "Device ID": "10EC-0256",
+            "Subsystem ID": "144DC1D9",
+            "Audio Endpoints": [
+                "Alto-falantes"
+            ],
+            "Controller Device ID": "8086-51CA"
+        },
+        "Tecnologia Intel\u00ae Smart Sound para microfones digitais": {
+            "Bus Type": "INTELAUDIO",
+            "Device ID": "8086-AE20",
+            "Subsystem ID": "144DC1D9",
+            "Audio Endpoints": [
+                "Grupo de microfones"
+            ],
+            "Controller Device ID": "8086-51CA"
+        },
+        "Tecnologia Intel\u00ae Smart Sound para \u00e1udio Bluetooth\u00ae": {
+            "Bus Type": "INTELAUDIO",
+            "Device ID": "8086-AE30",
+            "Subsystem ID": "144DC1D9",
+            "Controller Device ID": "8086-51CA"
+        }
+    },
+    "USB Controllers": {
+        "Intel(R) USB 3.10 eXtensible Host Controller - 1.20 (Microsoft)": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51ED",
+            "Subsystem ID": "C1D9144D",
+            "PCI Path": "PciRoot(0x0)/Pci(0x14,0x0)",
+            "ACPI Path": "\\_SB.PC00.XHCI"
+        },
+        "Intel(R) USB 3.20 eXtensible Host Controller - 1.20 (Microsoft)": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-A71E",
+            "Subsystem ID": "C1D9144D",
+            "PCI Path": "PciRoot(0x0)/Pci(0xd,0x0)",
+            "ACPI Path": "\\_SB.PC00.TXHC"
+        }
+    },
+    "Input": {
+        "Dispositivo definido pelo fornecedor compat\u00edvel com HID": {
+            "Bus Type": "ACPI",
+            "Device": "ELAN0B00",
+            "Device Type": "Dispositivo HID I2C"
+        },
+        "Dispositivo de Entrada USB": {
+            "Bus Type": "USB",
+            "Device ID": "3151-1020"
+        },
+        "Teclado Padr\u00e3o PS/2": {
+            "Bus Type": "ACPI",
+            "Device": "MSF0001",
+            "Device Type": "PS/2"
+        }
+    },
+    "Storage Controllers": {
+        "CL4-8D512 NVMe SSD M.2 (DRAM-less)": {
+            "Bus Type": "PCI",
+            "Device ID": "1E95-1007",
+            "Subsystem ID": "2267126F",
+            "PCI Path": "PciRoot(0x0)/Pci(0x6,0x2)/Pci(0x0,0x0)",
+            "ACPI Path": "\\_SB.PC00.PEG2.PEGP",
+            "Disk Drives": [
+                "SSSTC CL4-8D256"
+            ]
+        }
+    },
+    "Bluetooth": {
+        "Intel(R) Wireless Bluetooth(R)": {
+            "Bus Type": "USB",
+            "Device ID": "8087-0026"
+        }
+    },
+    "SD Controller": {
+        "Realtek USB 2.0 Card Reader": {
+            "Bus Type": "USB",
+            "Device ID": "0BDA-0129"
+        }
+    },
+    "System Devices": {
+        "Recursos da placa-m\u00e3e": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.PC00.PDRC"
+        },
+        "Recursos da placa-m\u00e3e_#1": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.PC00.LPCB.LDRC"
+        },
+        "Recursos da placa-m\u00e3e_#2": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.URSC"
+        },
+        "Intel(R) Innovation Platform Framework Generic Participant": {
+            "Bus Type": "ACPI",
+            "Device": "INTC1046",
+            "ACPI Path": "\\_SB.PC00.LPCB.H_EC.SNS1"
+        },
+        "Intel(R) Innovation Platform Framework Generic Participant_#1": {
+            "Bus Type": "ACPI",
+            "Device": "INTC1046",
+            "ACPI Path": "\\_SB.PC00.LPCB.H_EC.SNS2"
+        },
+        "Intel(R) Innovation Platform Framework Generic Participant_#2": {
+            "Bus Type": "ACPI",
+            "Device": "INTC1046",
+            "ACPI Path": "\\_SB.PC00.LPCB.H_EC.SNS3"
+        },
+        "Intel(R) Innovation Platform Framework Processor Participant": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-A71D",
+            "Subsystem ID": "C1D9144D",
+            "PCI Path": "PciRoot(0x0)/Pci(0x4,0x0)",
+            "ACPI Path": "\\_SB.PC00.TCPU"
+        },
+        "Microsoft ACPI-Compliant Embedded Controller": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C09",
+            "ACPI Path": "\\_SB.PC00.LPCB.H_EC"
+        },
+        "Ventilador ACPI": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C0B",
+            "ACPI Path": "\\_SB.PC00.LPCB.H_EC.FAN1"
+        },
+        "PCI standard host CPU bridge": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-A708",
+            "Subsystem ID": "C1D9144D",
+            "PCI Path": "PciRoot(0x0)/Pci(0x0,0x0)",
+            "ACPI Path": "\\_SB.PC00.MC__"
+        },
+        "Agregador do Processador ACPI": {
+            "Bus Type": "ACPI",
+            "Device": "ACPI000C",
+            "ACPI Path": "\\_SB.PAGD"
+        },
+        "Gerenciador de Volumes": {
+            "Bus Type": "ROOT",
+            "Device": "VOLMGR"
+        },
+        "Intel(R) Serial IO GPIO Host Controller - INTC1055": {
+            "Bus Type": "ACPI",
+            "Device": "INTC1055",
+            "ACPI Path": "\\_SB.GPI0"
+        },
+        "Driver de V\u00eddeo B\u00e1sico da Microsoft": {
+            "Bus Type": "ROOT",
+            "Device": "BASICDISPLAY"
+        },
+        "Intel(R) SMBus - 51A3": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51A3",
+            "Subsystem ID": "C1D9144D",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1f,0x4)",
+            "ACPI Path": "\\_SB.PC00.SBUS"
+        },
+        "Servi\u00e7o de Hipervisor da Microsoft": {
+            "Bus Type": "ROOT",
+            "Device": "HVSERVICE"
+        },
+        "Recursos da placa-m\u00e3e_#3": {
+            "Bus Type": "ACPI",
+            "Device": "INTC109C",
+            "ACPI Path": "\\_SB.PC00.LPCB.CWDT"
+        },
+        "Interface de Gerenciamento do Microsoft Windows para ACPI": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C14",
+            "ACPI Path": "\\_SB.WFDE"
+        },
+        "OED da Tecnologia Intel\u00ae Smart Sound": {
+            "Bus Type": "INTELAUDIO",
+            "Device ID": "8086-0222",
+            "Subsystem ID": "C1D9144D",
+            "ACPI Path": "\\_SB.PC00.HDAS.IDA_"
+        },
+        "Driver de Infraestrutura de Virtualiza\u00e7\u00e3o Microsoft Hyper-V": {
+            "Bus Type": "ROOT",
+            "Device": "VID"
+        },
+        "Timer de eventos de alta precis\u00e3o": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0103",
+            "ACPI Path": "\\_SB.PC00.LPCB.HPET"
+        },
+        "Recursos da placa-m\u00e3e_#4": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.ICLK"
+        },
+        "Enumerador de Barramento de Composi\u00e7\u00e3o": {
+            "Bus Type": "ROOT",
+            "Device": "COMPOSITEBUS"
+        },
+        "Enumerador de Unidade Virtual Microsoft": {
+            "Bus Type": "ROOT",
+            "Device": "VDRVROOT"
+        },
+        "Timer do sistema": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0100",
+            "ACPI Path": "\\_SB.PC00.LPCB.TIMR"
+        },
+        "Interface de Gerenciamento do Microsoft Windows para ACPI_#1": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C14",
+            "ACPI Path": "\\_SB.SWSD"
+        },
+        "Tampa ACPI": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C0D",
+            "ACPI Path": "\\_SB.LID0"
+        },
+        "Enumerador de Barramento de Raiz UMBus": {
+            "Bus Type": "ROOT",
+            "Device": "UMBUS"
+        },
+        "Driver de Arbitragem de Carregamento": {
+            "Bus Type": "ROOT",
+            "Device": "CAD"
+        },
+        "Intel(R) Shared SRAM - 51EF": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51EF",
+            "Subsystem ID": "00000000",
+            "PCI Path": "PciRoot(0x0)/Pci(0x14,0x2)"
+        },
+        "Interface de Gerenciamento do Microsoft Windows para ACPI_#2": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C14",
+            "ACPI Path": "\\_SB.WFTE"
+        },
+        "Complexo da Raiz de PCI Express": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0A08",
+            "ACPI Path": "\\_SB.PC00"
+        },
+        "Intel(R) GNA Scoring Accelerator module": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-A74F",
+            "Subsystem ID": "C1D9144D",
+            "PCI Path": "PciRoot(0x0)/Pci(0x8,0x0)",
+            "ACPI Path": "\\_SB.PC00.GNA0"
+        },
+        "Intel(R) Innovation Platform Framework Manager": {
+            "Bus Type": "ACPI",
+            "Device": "INTC10A0",
+            "ACPI Path": "\\_SB.IETM"
+        },
+        "desligar ACPI": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C0C",
+            "ACPI Path": "\\_SB.PWRB"
+        },
+        "Microsoft ACPI-Compliant System": {
+            "Bus Type": "ACPI_HAL",
+            "Device": "PNP0C08"
+        },
+        "Driver de Renderiza\u00e7\u00e3o B\u00e1sico da Microsoft": {
+            "Bus Type": "ROOT",
+            "Device": "BASICRENDER"
+        },
+        "Porta Raiz do PCI Express": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-A73D",
+            "Subsystem ID": "00000000",
+            "PCI Path": "PciRoot(0x0)/Pci(0x6,0x2)",
+            "ACPI Path": "\\_SB.PC00.PEG2"
+        },
+        "Intel(R) LPC Controller - 519D": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-519D",
+            "Subsystem ID": "C1D9144D",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1f,0x0)",
+            "ACPI Path": "\\_SB.PC00.LPCB"
+        },
+        "Sistema Microsoft Compat\u00edvel com UEFI": {
+            "Bus Type": "ACPI_HAL",
+            "Device": "UEFI"
+        },
+        "HuaqinCACLManager Device": {
+            "Bus Type": "SWD",
+            "Device": "DRIVERENUM"
+        },
+        "Bot\u00e3o de Recurso fixo ACPI": {
+            "Bus Type": "ACPI",
+            "Device": "FIXEDBUTTON"
+        },
+        "Recursos da placa-m\u00e3e_#5": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.PC00.ECMX"
+        },
+        "Alarme de Ativa\u00e7\u00e3o ACPI": {
+            "Bus Type": "ACPI",
+            "Device": "ACPI000E",
+            "ACPI Path": "\\_SB.AWAC"
+        },
+        "Intel(R) Power Engine Plug-in": {
+            "Bus Type": "ACPI",
+            "Device": "INT33A1",
+            "ACPI Path": "\\_SB.PEPD"
+        },
+        "Recursos da placa-m\u00e3e_#6": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0C02",
+            "ACPI Path": "\\_SB.IOTR"
+        },
+        "Intel(R) SPI (flash) Controller - 51A4": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51A4",
+            "Subsystem ID": "C1D9144D",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1f,0x5)"
+        },
+        "Enumerador de Adaptador de Rede Virtual NDIS": {
+            "Bus Type": "ROOT",
+            "Device": "NDISVIRTUALBUS"
+        },
+        "Barramento da Tecnologia Intel\u00ae Smart Sound": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51CA",
+            "Subsystem ID": "C1D9144D",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1f,0x3)",
+            "ACPI Path": "\\_SB.PC00.HDAS"
+        },
+        "Controlador de interrup\u00e7\u00e3o program\u00e1vel": {
+            "Bus Type": "ACPI",
+            "Device": "PNP0000",
+            "ACPI Path": "\\_SB.PC00.LPCB.IPIC"
+        },
+        "Microsoft System Management BIOS Driver": {
+            "Bus Type": "ROOT",
+            "Device": "MSSMBIOS"
+        },
+        "Intel(R) PCI Express Root Port #7 - 51BE": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51BE",
+            "Subsystem ID": "C1D9144D",
+            "PCI Path": "PciRoot(0x0)/Pci(0x1c,0x0)",
+            "ACPI Path": "\\_SB.PC00.RP07"
+        },
+        "Intel(R) Management Engine Interface #1": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51E0",
+            "Subsystem ID": "C1D9144D",
+            "PCI Path": "PciRoot(0x0)/Pci(0x16,0x0)",
+            "ACPI Path": "\\_SB.PC00.HECI"
+        },
+        "Samsung System Event Controller": {
+            "Bus Type": "ACPI",
+            "Device": "SAM0430",
+            "ACPI Path": "\\_SB.SCAI"
+        },
+        "Enumerador de Dispositivos de Software Plug and Play": {
+            "Bus Type": "ROOT",
+            "Device": "SYSTEM"
+        },
+        "Intel(R) Serial IO I2C Host Controller - 51E8": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-51E8",
+            "Subsystem ID": "C1D9144D",
+            "PCI Path": "PciRoot(0x0)/Pci(0x15,0x0)",
+            "ACPI Path": "\\_SB.PC00.I2C0"
+        },
+        "Barramento do Redirecionador de Dispositivos de \u00c1rea de Trabalho Remota": {
+            "Bus Type": "ROOT",
+            "Device": "RDPBUS"
+        },
+        "Porta Raiz do PCI Express_#1": {
+            "Bus Type": "PCI",
+            "Device ID": "8086-A74D",
+            "Subsystem ID": "00000000",
+            "PCI Path": "PciRoot(0x0)/Pci(0x6,0x0)",
+            "ACPI Path": "\\_SB.PC00.PEG0"
+        }
+    }
+}
